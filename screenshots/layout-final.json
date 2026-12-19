@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lumen Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 2074,
+      "bodyTextHash": "8afb839ed5ab145750ca7103375d230885536584723b0de769b81b3c61bddbc6",
+      "bodyTextPrefix": "Очередь загружена Lumen Desk Powered by Grok Поддержка Nimbus За",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/layout-final.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lumen Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 2074,
+      "bodyTextHash": "8afb839ed5ab145750ca7103375d230885536584723b0de769b81b3c61bddbc6",
+      "bodyTextPrefix": "Очередь загружена Lumen Desk Powered by Grok Поддержка Nimbus За",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/layout-final-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/layout-final.json"
+}
